@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Project specific
+# Ignore YOLO model weights (these are large and usually downloaded automatically)
+models/*.pt
+models/*.weights
+
+# Ignore video files used for testing
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Ignore generated lane configurations (these are specific to the user's camera angle)
+lanes_config.json
